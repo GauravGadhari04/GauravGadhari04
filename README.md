@@ -48,6 +48,17 @@
 
 ## 🚀 My Projects
 
+### 🎓 EducationSphere
+
+A student-focused educational platform designed to make learning more accessible and engaging.
+
+[![EducationSphere](https://img.shields.io/badge/Project-EducationSphere-blue?style=for-the-badge&logo=github)](https://github.com/GauravGadhari04/educationsphere)
+
+[![Live Demo](https://img.shields.io/badge/LIVE-DEMO-success?style=for-the-badge)](https://gauravgadhari04.github.io/educationsphere/)
+
+[![GitHub](https://img.shields.io/badge/SOURCE-CODE-black?style=for-the-badge&logo=github)](https://github.com/GauravGadhari04/educationsphere)
+
+
 Explore my repositories:
 
 [![Repositories](https://img.shields.io/badge/Explore-GitHub_Projects-00D9FF?style=for-the-badge&logo=github)](https://github.com/GauravGadhari04?tab=repositories)
